@@ -1,0 +1,8 @@
+{
+  "name": "Sri Chakreshwari Veg Family Restaurant",
+  "description": "Premium, luxury website for Sri Chakreshwari Veg Family Restaurant with branches in Kundapura and Hemmady, Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

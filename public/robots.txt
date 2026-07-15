@@ -1,0 +1,6 @@
+# robots.txt for Sri Chakreshwari Veg Family Restaurant
+User-agent: *
+Allow: /
+
+# Sitemap link
+Sitemap: https://srichakreshwari.com/sitemap.xml
